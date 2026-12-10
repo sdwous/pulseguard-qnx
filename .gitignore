@@ -1,0 +1,4 @@
+build/
+qemu-image/
+qemu-run.log
+*.o
